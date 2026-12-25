@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hey all, I'm CypherMurray
 
-<!--
-**CypherMurray/CypherMurray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer · speaks Japanese
 
-Here are some ideas to get you started:
+I'm a platform engineer. Keep calm and refactor. Writing from Oulu Finland.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Toolbox
+
+- Perl, Rust, Python & PyTorch, Dart, Lua, C
+
+## Spoken languages
+
+- Speaks Arabic, Mandarin & a bit of Serbian
+
+## Off the clock
+
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+## These days
+
+- 🔨 Building a home lab setup
+- 📚 Learning Zig and C#
